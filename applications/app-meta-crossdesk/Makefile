@@ -3,7 +3,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_VERSION:=0.0.1
-PKG_RELEASE:=r20261201
+PKG_RELEASE:=20261201
 
 META_TITLE:=CrossDesk
 META_DEPENDS:=+luci-app-crossdesk +luci-i18n-crossdesk-zh-cn +docker-deps
