@@ -2,7 +2,7 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.3.0
+PKG_VERSION:=0.3.1
 PKG_RELEASE:=1
 META_TITLE:=IP 动态感知
 META_TITLE.en:=IP Sense
@@ -13,8 +13,8 @@ META_AUTHOR:=wangbujiangwude
 META_ARCH:=aarch64
 META_TAGS:=net tool service
 META_LUCI_ENTRY:=/cgi-bin/luci/admin/services/ipsense
-META_WEBSITE:=https://github.com/wangbujiangwude/ipsense-fnos
-META_TUTORIAL:=https://github.com/wangbujiangwude/ipsense-fnos/tree/main/openwrt
+META_WEBSITE:=https://github.com/wangbujiangwude/ipsense
+META_TUTORIAL:=https://github.com/wangbujiangwude/ipsense/tree/main/openwrt
 
 include ../../meta.mk
 
