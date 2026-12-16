@@ -13,7 +13,7 @@ META_ARCH:=x86_64
 META_TAGS:=tool
 META_LUCI_ENTRY:=/cgi-bin/luci/admin/services/codex-istore
 META_WEBSITE:=https://github.com/PristineStream/codex-istore
-META_TUTORIAL:=https://github.com/PristineStream/codex-istore/blob/main/README.md
+META_TUTORIAL:=https://github.com/PristineStream/codex-istore/blob/55cf08126ffefdfe2cf5e786c06fe540d3588fe1/README.md
 
 include ../../meta.mk
 
