@@ -2,11 +2,11 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=1.3.5
+PKG_VERSION:=1.4.0
 PKG_RELEASE:=1
 
 META_TITLE:=Xbox 下载助手
-META_DESCRIPTION:=为指定设备管理 Xbox 游戏和应用的下载线路，支持 CDN 节点测速、DNS 选点和 HTTP 302 跳转。安装后在「服务 → Xbox 下载助手」添加设备并启用。
+META_DESCRIPTION:=为不同设备单独设置 Xbox 游戏和应用的下载线路，支持 CDN 节点测速、DNS 选点、HTTP 302 跳转和连接诊断。
 META_AUTHOR:=Zachery Liu
 META_DEPENDS:=+luci-app-xboxdownload-openwrt
 META_ARCH:=x86_64 aarch64
