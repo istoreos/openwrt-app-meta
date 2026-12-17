@@ -4,7 +4,7 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.2.12
+PKG_VERSION:=0.2.21
 PKG_RELEASE:=1
 
 META_TITLE:=LinuxBox 子系统
