@@ -4,7 +4,7 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.2.21
+PKG_VERSION:=0.2.22
 PKG_RELEASE:=1
 
 META_TITLE:=LinuxBox 子系统
@@ -19,3 +19,4 @@ META_WEBSITE:=https://github.com/HWYWL/LinuxBox
 META_TUTORIAL:=https://github.com/HWYWL/LinuxBox/blob/main/README.md
 
 include ../../meta.mk
+# $(eval $(call BuildPackage,$(PKG_NAME)))
