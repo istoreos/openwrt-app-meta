@@ -2,11 +2,11 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=1.4.1
+PKG_VERSION:=1.4.5
 PKG_RELEASE:=1
 META_TITLE:=夸克网盘直挂
 META_TITLE.en:=Quark Drive Mount
-META_DEPENDS:=+luci-app-quarkopen
+META_DEPENDS:=+quarkopen +luci-app-quarkopen
 META_DESCRIPTION:=把夸克网盘通过开放 API 直挂为本地 FUSE 文件系统，支持目录/文件缓存、顺序预读、Jellyfin 友好，带 LuCI 管理界面与开机自启。
 META_DESCRIPTION.en:=Mount Quark cloud drive as a local FUSE filesystem with caching, prefetch and a LuCI control panel.
 META_AUTHOR:=LyricsGod
