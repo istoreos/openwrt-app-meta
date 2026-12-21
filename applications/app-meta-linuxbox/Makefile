@@ -4,10 +4,10 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.2.22
+PKG_VERSION:=0.5.12
 PKG_RELEASE:=1
 
-META_TITLE:=LinuxBox 子系统
+META_TITLE:=LinuxBox
 META_TITLE.en:=LinuxBox
 META_DEPENDS:=+luci-app-linuxbox
 META_DESCRIPTION:=在 OpenWrt 上运行带独立 IP 的完整 Linux 子系统，支持 Ubuntu、Debian、Alpine、Fedora、Rocky Linux、openEuler、Anolis OS、openSUSE、Arch Linux 共 9 个发行版 21 个版本，网页选择硬盘安装与切换，独立 DHCP IP 与 SSH 登录。
