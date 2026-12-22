@@ -2,7 +2,7 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=1.4.5
+PKG_VERSION:=1.4.6
 PKG_RELEASE:=1
 META_TITLE:=夸克网盘直挂
 META_TITLE.en:=Quark Drive Mount
