@@ -3,15 +3,15 @@
 include $(TOPDIR)/rules.mk
 
 PKG_VERSION:=1.0.0
-PKG_RELEASE:=5
+PKG_RELEASE:=8
 META_TITLE:=DSH
 META_TITLE.en:=DSH
-META_DEPENDS:=+dsh +luci-app-dsh +luci-i18n-dsh-zh-cn +docker-deps
-META_DESCRIPTION:=DeepSeek Harness Web 工作台，提供模型、会话、工具、审批和插件能力，并在受控 Docker 容器中运行。
-META_DESCRIPTION.en:=DeepSeek Harness Web workbench for models, sessions, tools, approvals and plugins, running in a controlled Docker container.
+META_DEPENDS:=+dsh-native +luci-app-dsh +luci-i18n-dsh-zh-cn
+META_DESCRIPTION:=DeepSeek Harness Web 工作台，支持标准 Native 与 Docker 运行方式，提供模型、会话、工具、审批和插件能力。
+META_DESCRIPTION.en:=DeepSeek Harness Web workbench with Standard Native and Docker backends for models, sessions, tools, approvals and plugins.
 META_AUTHOR:=DeepSeek AI / LinkEase
 META_ARCH:=x86_64 aarch64
-META_TAGS:=ai docker
+META_TAGS:=ai native docker
 META_LUCI_ENTRY:=/cgi-bin/luci/admin/services/dsh
 META_WEBSITE:=https://github.com/deepseek-ai/deepseek-harness
 META_AUTOCONF:=path enable
