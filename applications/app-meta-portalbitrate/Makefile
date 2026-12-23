@@ -2,8 +2,8 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.0.2
-PKG_RELEASE:=20261219
+PKG_VERSION:=0.0.3
+PKG_RELEASE:=20261222
 META_TITLE:=PS Portal 码率增强
 META_TITLE.en:=Portal High Bitrate
 META_DEPENDS:=+portalbitrate +luci-app-portalbitrate +luci-i18n-portalbitrate-zh-cn
