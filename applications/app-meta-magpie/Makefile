@@ -4,7 +4,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_VERSION:=0.1.7217
-PKG_RELEASE:=1
+PKG_RELEASE:=2
 META_TITLE:=magpie
 META_TITLE.en:=magpie
 META_DEPENDS:=+magpie
