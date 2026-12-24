@@ -1,7 +1,7 @@
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.8.0
-PKG_RELEASE:=1
+PKG_VERSION:=1.0.0
+PKG_RELEASE:=2
 PKG_LICENSE:=Apache-2.0
 META_TITLE:=Codex工作台
 META_TITLE.en:=Codex Workspace for iStoreOS (community plugin)
@@ -13,7 +13,7 @@ META_ARCH:=x86_64
 META_TAGS:=tool
 META_LUCI_ENTRY:=/cgi-bin/luci/admin/services/codex-istore
 META_WEBSITE:=https://github.com/PristineStream/codex-istore
-META_TUTORIAL:=https://github.com/PristineStream/codex-istore/blob/71240c62ead7bc0e901df6b123f5ed5a7473a430/README.md
+META_TUTORIAL:=https://github.com/PristineStream/codex-istore/blob/05702e1fa2b5357ebaa7c9318d99667e83af557b/README.md
 
 include ../../meta.mk
 
