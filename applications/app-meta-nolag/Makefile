@@ -3,11 +3,11 @@
 # Copyright (C) 2026 GHYHC
 #
 # 本文件是 iStore 软件商店的应用元数据，只描述“商店里怎么展示这个应用”，
-# 不含应用本体。应用本体的 ipk 在 istore-repo 的 bin/packages/<架构>/nas/ 下。
+# 不含应用本体。应用本体的 ipk 在 istore-repo 的 bin/packages/all/nas_luci/ 下。
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=1.5.3
+PKG_VERSION:=1.5.4
 PKG_RELEASE:=1
 
 META_TITLE:=防卡顿
@@ -19,7 +19,7 @@ META_AUTHOR:=GHYHC
 META_TAGS:=net tool
 META_LUCI_ENTRY:=/cgi-bin/luci/admin/network/nolag
 META_WEBSITE:=https://github.com/GHYHC/luci-app-nolag
-META_ARCH:=x86_64 aarch64
+META_ARCH:=all
 
 include ../../meta.mk
 # call BuildPackage - OpenWrt buildroot signature
