@@ -2,8 +2,8 @@
 
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=0.0.2
-PKG_RELEASE:=1
+PKG_VERSION:=0.0.3
+PKG_RELEASE:=20261225
 META_TITLE:=IconHub 图标补完计划
 META_TITLE.en:=IconHub Device Icons
 META_DEPENDS:=+luci-app-iconhub +luci-i18n-iconhub-zh-cn
