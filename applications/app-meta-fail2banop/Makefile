@@ -1,7 +1,7 @@
 include $(TOPDIR)/rules.mk
 
-PKG_VERSION:=1.0.2
-PKG_RELEASE:=1
+PKG_VERSION:=1.0.3
+PKG_RELEASE:=2
 META_TITLE:=Fail2Ban 防护
 META_TITLE.en:=Fail2Ban OpenWrt
 META_DEPENDS:=+fail2banop +luci-app-fail2banop
