@@ -14,3 +14,5 @@ META_UCI:=fail2banop
 META_WEBSITE:=https://github.com/linkease/fail2ban-openwrt
 
 include ../../meta.mk
+
+# call BuildPackage - OpenWrt buildroot signature
